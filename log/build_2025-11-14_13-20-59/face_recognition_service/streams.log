@@ -1,0 +1,40 @@
+[0.855s] Invoking command in '/home/xiaver/ros2_face_recognition/src/face_recognition_service': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/xiaver/ros2_face_recognition/build/face_recognition_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/face_recognition_service build --build-base /home/xiaver/ros2_face_recognition/build/face_recognition_service/build install --record /home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log --single-version-externally-managed install_data
+[1.059s] running egg_info
+[1.059s] creating ../../build/face_recognition_service/face_recognition_service.egg-info
+[1.073s] writing ../../build/face_recognition_service/face_recognition_service.egg-info/PKG-INFO
+[1.073s] writing dependency_links to ../../build/face_recognition_service/face_recognition_service.egg-info/dependency_links.txt
+[1.074s] writing entry points to ../../build/face_recognition_service/face_recognition_service.egg-info/entry_points.txt
+[1.074s] writing requirements to ../../build/face_recognition_service/face_recognition_service.egg-info/requires.txt
+[1.074s] writing top-level names to ../../build/face_recognition_service/face_recognition_service.egg-info/top_level.txt
+[1.074s] writing manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+[1.103s] reading manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+[1.103s] adding license file 'LICENSE'
+[1.103s] writing manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+[1.104s] running build
+[1.104s] running build_py
+[1.104s] creating /home/xiaver/ros2_face_recognition/build/face_recognition_service/build
+[1.104s] creating /home/xiaver/ros2_face_recognition/build/face_recognition_service/build/lib
+[1.104s] creating /home/xiaver/ros2_face_recognition/build/face_recognition_service/build/lib/face_recognition_service
+[1.104s] copying face_recognition_service/face_recognition_service_node.py -> /home/xiaver/ros2_face_recognition/build/face_recognition_service/build/lib/face_recognition_service
+[1.104s] copying face_recognition_service/__init__.py -> /home/xiaver/ros2_face_recognition/build/face_recognition_service/build/lib/face_recognition_service
+[1.104s] running install
+[1.109s] running install_lib
+[1.123s] creating /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service
+[1.123s] copying /home/xiaver/ros2_face_recognition/build/face_recognition_service/build/lib/face_recognition_service/face_recognition_service_node.py -> /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service
+[1.123s] copying /home/xiaver/ros2_face_recognition/build/face_recognition_service/build/lib/face_recognition_service/__init__.py -> /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service
+[1.124s] byte-compiling /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service/face_recognition_service_node.py to face_recognition_service_node.cpython-312.pyc
+[1.124s] byte-compiling /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service/__init__.py to __init__.cpython-312.pyc
+[1.124s] running install_data
+[1.125s] creating /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/ament_index
+[1.125s] creating /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/ament_index/resource_index
+[1.125s] creating /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/ament_index/resource_index/packages
+[1.125s] copying resource/face_recognition_service -> /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/ament_index/resource_index/packages
+[1.125s] copying package.xml -> /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/face_recognition_service
+[1.125s] creating /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/face_recognition_service/resource
+[1.125s] copying resource/default.jpg -> /home/xiaver/ros2_face_recognition/install/face_recognition_service/share/face_recognition_service/resource
+[1.127s] running install_egg_info
+[1.142s] Copying ../../build/face_recognition_service/face_recognition_service.egg-info to /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service-0.0.0-py3.12.egg-info
+[1.142s] running install_scripts
+[1.237s] Installing face_recognition_service_node script to /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/face_recognition_service
+[1.237s] writing list of installed files to '/home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log'
+[1.256s] Invoked command in '/home/xiaver/ros2_face_recognition/src/face_recognition_service' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/xiaver/ros2_face_recognition/build/face_recognition_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/face_recognition_service build --build-base /home/xiaver/ros2_face_recognition/build/face_recognition_service/build install --record /home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log --single-version-externally-managed install_data

@@ -1,0 +1,5 @@
+  File "/home/xiaver/ros2_face_recognition/install/face_recognition_client/lib/python3.12/site-packages/face_recognition_client/face_recognition_client_node.py", line 146
+    thread = threading.Thread(target= lambda (): rclpy.spin(node), args=("线程1", 2))
+                                             ^
+SyntaxError: invalid syntax
+

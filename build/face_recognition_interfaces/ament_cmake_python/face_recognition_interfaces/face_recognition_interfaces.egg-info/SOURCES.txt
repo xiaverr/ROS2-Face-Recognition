@@ -1,0 +1,8 @@
+setup.py
+face_recognition_interfaces/__init__.py
+face_recognition_interfaces.egg-info/PKG-INFO
+face_recognition_interfaces.egg-info/SOURCES.txt
+face_recognition_interfaces.egg-info/dependency_links.txt
+face_recognition_interfaces.egg-info/top_level.txt
+face_recognition_interfaces/srv/__init__.py
+face_recognition_interfaces/srv/_face_recognition.py

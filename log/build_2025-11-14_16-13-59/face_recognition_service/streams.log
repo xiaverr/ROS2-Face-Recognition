@@ -1,0 +1,22 @@
+[0.821s] Invoking command in '/home/xiaver/ros2_face_recognition/src/face_recognition_service': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/xiaver/ros2_face_recognition/build/face_recognition_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages:/home/xiaver/ros2_face_recognition/install/face_recognition_interfaces/lib/python3.12/site-packages:/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages:/home/xiaver/ros2_face_recognition/install/face_recognition_client/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/face_recognition_service build --build-base /home/xiaver/ros2_face_recognition/build/face_recognition_service/build install --record /home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log --single-version-externally-managed install_data
+[1.025s] running egg_info
+[1.039s] writing ../../build/face_recognition_service/face_recognition_service.egg-info/PKG-INFO
+[1.039s] writing dependency_links to ../../build/face_recognition_service/face_recognition_service.egg-info/dependency_links.txt
+[1.040s] writing entry points to ../../build/face_recognition_service/face_recognition_service.egg-info/entry_points.txt
+[1.040s] writing requirements to ../../build/face_recognition_service/face_recognition_service.egg-info/requires.txt
+[1.040s] writing top-level names to ../../build/face_recognition_service/face_recognition_service.egg-info/top_level.txt
+[1.068s] reading manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+[1.068s] adding license file 'LICENSE'
+[1.069s] writing manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+[1.069s] running build
+[1.069s] running build_py
+[1.069s] running install
+[1.074s] running install_lib
+[1.088s] running install_data
+[1.089s] running install_egg_info
+[1.105s] removing '/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service-0.0.0-py3.12.egg-info' (and everything under it)
+[1.106s] Copying ../../build/face_recognition_service/face_recognition_service.egg-info to /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service-0.0.0-py3.12.egg-info
+[1.106s] running install_scripts
+[1.210s] Installing face_recognition_service_node script to /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/face_recognition_service
+[1.210s] writing list of installed files to '/home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log'
+[1.249s] Invoked command in '/home/xiaver/ros2_face_recognition/src/face_recognition_service' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/xiaver/ros2_face_recognition/build/face_recognition_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages:/home/xiaver/ros2_face_recognition/install/face_recognition_interfaces/lib/python3.12/site-packages:/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages:/home/xiaver/ros2_face_recognition/install/face_recognition_client/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/face_recognition_service build --build-base /home/xiaver/ros2_face_recognition/build/face_recognition_service/build install --record /home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log --single-version-externally-managed install_data

@@ -1,0 +1,2 @@
+[console_scripts]
+face_recognition_service_node = face_recognition_service.face_recognition_service_node:main

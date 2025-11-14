@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/face_recognition_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/face_recognition_interfaces/srv/detail/face_recognition__type_support.c.o"
+  "CMakeFiles/face_recognition_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/face_recognition_interfaces/srv/detail/face_recognition__type_support.c.o.d"
+  "libface_recognition_interfaces__rosidl_typesupport_introspection_c.pdb"
+  "libface_recognition_interfaces__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/face_recognition_interfaces/srv/detail/face_recognition__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/face_recognition_interfaces/srv/detail/face_recognition__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/face_recognition_interfaces__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

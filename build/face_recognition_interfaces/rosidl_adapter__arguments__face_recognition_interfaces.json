@@ -1,0 +1,6 @@
+{
+  "package_name": "face_recognition_interfaces",
+  "non_idl_tuples": [
+    "/home/xiaver/ros2_face_recognition/src/face_recognition_interfaces:srv/FaceRecognition.srv"
+  ]
+}

@@ -1,0 +1,21 @@
+running egg_info
+writing ../../build/face_recognition_service/face_recognition_service.egg-info/PKG-INFO
+writing dependency_links to ../../build/face_recognition_service/face_recognition_service.egg-info/dependency_links.txt
+writing entry points to ../../build/face_recognition_service/face_recognition_service.egg-info/entry_points.txt
+writing requirements to ../../build/face_recognition_service/face_recognition_service.egg-info/requires.txt
+writing top-level names to ../../build/face_recognition_service/face_recognition_service.egg-info/top_level.txt
+reading manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/face_recognition_service/face_recognition_service.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+byte-compiling /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service/face_recognition_service_node.py to face_recognition_service_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/face_recognition_service/face_recognition_service.egg-info to /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/python3.12/site-packages/face_recognition_service-0.0.0-py3.12.egg-info
+running install_scripts
+Installing face_recognition_service_node script to /home/xiaver/ros2_face_recognition/install/face_recognition_service/lib/face_recognition_service
+writing list of installed files to '/home/xiaver/ros2_face_recognition/build/face_recognition_service/install.log'
