@@ -1,2 +1,0 @@
-[console_scripts]
-face_recognition_client_node = face_recognition_client.face_recognition_client_node:main
